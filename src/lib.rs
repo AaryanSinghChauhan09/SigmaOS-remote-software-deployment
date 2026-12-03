@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-remote-software-deployment: remote software deployment component model.
 //!
 //! Real implementation: deployments, events, validation, deterministic storage.
