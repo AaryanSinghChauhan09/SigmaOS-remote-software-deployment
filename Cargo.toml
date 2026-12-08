@@ -3,7 +3,7 @@ name = "SigmaOS-remote-software-deployment"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS remote-software-deployment component - cloud"
+description = "SigmaOS remote-software-deployment component - backend dispatch"
 
 [lib]
 name = "remote_software_deployment"
