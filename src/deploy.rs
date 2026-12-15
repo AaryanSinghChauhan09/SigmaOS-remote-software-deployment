@@ -758,6 +758,9 @@ pub fn filter_by_tags(tasks: &[Task], spec: &str) -> Vec<usize> {
     let mut exclude: Vec<String> = Vec::new();
     for part in spec.split(',') {
         let p = part.trim();
+        if p.is_empty() {
+            continue;
+        }
         if let Some(t) = p.strip_prefix('!') {
             exclude.push(t.trim_end_matches("tag:").to_string());
         } else {
