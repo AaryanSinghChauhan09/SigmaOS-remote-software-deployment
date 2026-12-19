@@ -1,6 +1,6 @@
 ---
 name: sigmaos-remote-software-deployment-maintenance
-description: Maintain SigmaOS-remote-software-deployment (system): Remote Software Deployment
+description: "Maintain SigmaOS-remote-software-deployment (system): Remote Software Deployment"
 ---
 
 # SigmaOS-remote-software-deployment Maintenance & Parity Skill
