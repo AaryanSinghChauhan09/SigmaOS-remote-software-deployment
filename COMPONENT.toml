@@ -7,7 +7,7 @@ description = "Remote Software Deployment"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-remote-software-deployment"]
 depends_on = []
 
 [maturity]
