@@ -1,6 +1,6 @@
 # SigmaOS-remote-software-deployment
 
-- **Description:** Remote Software Deployment
+- **Description:** Remote software deployment — backend-dispatch library for SigmaOS fleet tools
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~1009 non-empty LOC
 - **Tests:** `tests/` present

@@ -3,7 +3,7 @@ name = "SigmaOS-remote-software-deployment"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Remote Software Deployment"
+description = "Remote software deployment — backend-dispatch library for SigmaOS fleet tools"
 upstream = []
 
 [contract]

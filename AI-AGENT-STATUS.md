@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-remote-software-deployment
-- **Description:** Remote Software Deployment
+- **Description:** Remote software deployment — backend-dispatch library for SigmaOS fleet tools
 - **Implementation:** Rust — 4 source file(s), ~1019 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3

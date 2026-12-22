@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Remote Software Deployment
+- **Description:** Remote software deployment — backend-dispatch library for SigmaOS fleet tools
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-remote-software-deployment` · Version `0.1.0` · Kind `cloud` · Category `Cloud`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

@@ -1,10 +1,10 @@
 # SigmaOS-remote-software-deployment
 
-Remote Software Deployment
+Remote software deployment — backend-dispatch library for SigmaOS fleet tools
 
 ## Overview
 
-`SigmaOS-remote-software-deployment` — Remote Software Deployment. It follows the fleet-wide
+`SigmaOS-remote-software-deployment` — Remote software deployment — backend-dispatch library for SigmaOS fleet tools. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

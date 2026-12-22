@@ -1,6 +1,6 @@
 # SigmaOS-remote-software-deployment Component Wiki
 
-Remote Software Deployment
+Remote software deployment — backend-dispatch library for SigmaOS fleet tools
 
 ## Component contract
 
