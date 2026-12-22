@@ -4,7 +4,7 @@ Remote Software Deployment
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-remote-software-deployment`
 - **Maturity:** Implemented
 - **Language:** rust
 
