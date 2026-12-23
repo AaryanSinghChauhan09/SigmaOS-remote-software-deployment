@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-remote-software-deployment` code, tes
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | "component" |
+| **Provides** | "sigmaos-remote-software-deployment" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
