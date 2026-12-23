@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "Remote software deployment — backend-dispatch library for SigmaOS fleet tools"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
